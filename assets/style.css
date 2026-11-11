@@ -1,0 +1,82 @@
+
+/* Nền chính */
+.stApp {
+    background-color: #F6F8FC;
+    color: #172B4D;
+}
+
+/* Nội dung trung tâm */
+.block-container {
+    max-width: 1350px;
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #FFFFFF;
+    border-right: 1px solid #E5EAF2;
+}
+
+/* Tiêu đề */
+h1 {
+    color: #174EA6;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+h2, h3 {
+    color: #233B61;
+}
+
+/* Thẻ thống kê */
+div[data-testid="stMetric"] {
+    background: #FFFFFF;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #E5EAF2;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #64748B;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #174EA6;
+    font-weight: 750;
+}
+
+/* Nút bấm */
+.stButton > button[kind="primary"],
+.stFormSubmitButton > button[kind="primary"] {
+    background: #2563EB;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 0.7rem 1rem;
+}
+
+.stButton > button[kind="primary"]:hover,
+.stFormSubmitButton > button[kind="primary"]:hover {
+    background: #1D4ED8;
+}
+
+/* Form nhập liệu */
+div[data-testid="stForm"] {
+    background: #FFFFFF;
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid #E5EAF2;
+}
+
+/* Bảng dữ liệu */
+div[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Đường phân cách */
+hr {
+    border-color: #E5EAF2;
+}

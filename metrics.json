@@ -1,0 +1,97 @@
+{
+  "accuracy": 0.49583333333333335,
+  "classification_report": {
+    "Thấp": {
+      "precision": 0.53125,
+      "recall": 0.24285714285714285,
+      "f1-score": 0.3333333333333333,
+      "support": 70.0
+    },
+    "Trung bình": {
+      "precision": 0.52,
+      "recall": 0.6554621848739496,
+      "f1-score": 0.5799256505576208,
+      "support": 119.0
+    },
+    "Cao": {
+      "precision": 0.41379310344827586,
+      "recall": 0.47058823529411764,
+      "f1-score": 0.44036697247706424,
+      "support": 51.0
+    },
+    "accuracy": 0.49583333333333335,
+    "macro avg": {
+      "precision": 0.4883477011494253,
+      "recall": 0.45630252100840335,
+      "f1-score": 0.4512086521226728,
+      "support": 240.0
+    },
+    "weighted avg": {
+      "precision": 0.5007122844827586,
+      "recall": 0.49583333333333335,
+      "f1-score": 0.47834667227508537,
+      "support": 240.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      17,
+      46,
+      7
+    ],
+    [
+      14,
+      78,
+      27
+    ],
+    [
+      1,
+      26,
+      24
+    ]
+  ],
+  "labels": [
+    "Thấp",
+    "Trung bình",
+    "Cao"
+  ],
+  "train_size": 960,
+  "test_size": 240,
+  "label_counts": {
+    "Trung bình": 597,
+    "Thấp": 347,
+    "Cao": 256
+  },
+  "model_comparison": {
+    "dummy": {
+      "train_accuracy": 0.4979166666666667,
+      "test_accuracy": 0.49583333333333335,
+      "accuracy_gap": 0.002083333333333326,
+      "test_f1_macro": 0.22098421541318478
+    },
+    "baseline": {
+      "train_accuracy": 0.6041666666666666,
+      "test_accuracy": 0.39166666666666666,
+      "accuracy_gap": 0.21249999999999997,
+      "test_f1_macro": 0.35942033086108105
+    },
+    "optimized": {
+      "train_accuracy": 0.5416666666666666,
+      "test_accuracy": 0.49583333333333335,
+      "accuracy_gap": 0.04583333333333328,
+      "test_f1_macro": 0.45120865212267275
+    }
+  },
+  "optimization": {
+    "best_params": {
+      "tree__criterion": "entropy",
+      "tree__max_depth": 3,
+      "tree__min_samples_leaf": 20,
+      "tree__min_samples_split": 2
+    },
+    "cv_f1_macro": 0.48542381897703013,
+    "cv_folds": 5,
+    "scoring": "f1_macro"
+  },
+  "data_source_note": "Kiểm tra nguồn dữ liệu: dữ liệu giả lập chỉ phù hợp minh họa, không chứng minh hiệu quả thực tế."
+}
