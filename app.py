@@ -1,5 +1,3 @@
-from pathlib import Path
-import json
 import joblib
 import pandas as pd
 import streamlit as st
@@ -9,7 +7,27 @@ from sklearn.tree import plot_tree
 import numpy as np
 import plotly.graph_objects as go
 
-BASE = Path(__file__).resolve().parent
+from train_model import (
+    BASE, CLUB, DATA_FILE, FEATURES, GENDER_COLUMNS, GENDERS, GROUPS,
+    LEVELS, MODEL_FILE, TARGET, read_data,
+)
+
+LEVEL_COLORS = {"Thấp": "#EF4444", "Trung bình": "#F59E0B", "Cao": "#22C55E"}
+
+
+def chart_group_shares(frame, column, order):
+    counts = pd.crosstab(frame[column], frame["Mức độ tham gia"])
+    shares = counts.div(counts.sum(axis=1), axis=0).mul(100)
+    chart_data = shares.reset_index().melt(
+        id_vars=column, var_name="Mức độ", value_name="Tỷ lệ (%)"
+    )
+    return px.bar(
+        chart_data, x=column, y="Tỷ lệ (%)", color="Mức độ", barmode="stack",
+        color_discrete_map=LEVEL_COLORS,
+        category_orders={column: order, "Mức độ": list(LEVELS.values())},
+        range_y=[0, 100],
+    )
+
 st.set_page_config(page_title='Dự đoán hoạt động xã hội',page_icon='🎓',layout='wide')
 
 # Đọc CSS từ thư mục assets
@@ -36,6 +54,10 @@ st.markdown(
 st.caption(
     "Dashboard tương tác | Machine Learning | "
     "Decision Tree Classification"
+)
+
+st.caption(
+    "Nguồn dữ liệu: Mẫu giả lập theo bảng hỏi, đã làm sạch và mã hóa."
 )
 
 st.divider()
@@ -66,7 +88,7 @@ with st.sidebar:
 
     st.markdown("**Thông tin hệ thống**")
     st.caption("Thuật toán: Decision Tree")
-    st.caption("Thuộc tính đầu vào: 9")
+    st.caption("Đầu vào: 9 câu hỏi, mã hóa thành 11 cột")
     st.caption("Nhãn dự đoán: 3")
 
     st.divider()
@@ -75,12 +97,42 @@ with st.sidebar:
         "Đề tài môn Khoa học dữ liệu và ứng dụng"
     )
 
-model_file = BASE/'decision_tree.joblib'
-data_file = BASE / 'data' / 'du_lieu_da_xu_ly.csv'
-metrics_file = BASE/'metrics.json'
-model = joblib.load(model_file) if model_file.exists() else None
-df = pd.read_csv(data_file) if data_file.exists() else None
-metrics = json.loads(metrics_file.read_text(encoding='utf-8')) if metrics_file.exists() else None
+try:
+    numeric_df, data_hash = read_data()
+except (OSError, ValueError) as error:
+    st.error(f"Không thể đọc `{DATA_FILE.name}`. {error}")
+    st.stop()
+
+# Giải mã để hiển thị bảng, bộ lọc và biểu đồ bằng tiếng Việt.
+df = pd.DataFrame({
+    "Tuổi": numeric_df["tuoi"],
+    "Giới tính": numeric_df[GENDER_COLUMNS].idxmax(axis=1).str.removeprefix("gioi_tinh_"),
+    "Năm học hiện tại": numeric_df["nam_hoc"].map(dict(enumerate(GROUPS["nam_hoc"], 1))),
+    "Thời gian học trung bình mỗi ngày": numeric_df["gio_hoc_ngay"].map(
+        dict(enumerate(GROUPS["gio_hoc_ngay"], 1))
+    ),
+    "Thời gian rảnh trung bình mỗi tuần": numeric_df["gio_ranh_tuan"].map(
+        dict(enumerate(GROUPS["gio_ranh_tuan"], 1))
+    ),
+    "Tham gia CLB": numeric_df["tham_gia_clb"].map(CLUB),
+    "Khuyến khích bạn bè": numeric_df["anh_huong_ban_be"],
+    "Hỗ trợ nhà trường": numeric_df["ho_tro_nha_truong"],
+    "Mức độ quan tâm": numeric_df["muc_quan_tam"].map(
+        dict(enumerate(GROUPS["muc_quan_tam"], 1))
+    ),
+    "Mức độ tham gia": numeric_df[TARGET].map(LEVELS),
+})
+
+model = metrics = None
+if page in ("🔮 Dự đoán", "🌳 Đánh giá mô hình") and MODEL_FILE.exists():
+    try:
+        bundle = joblib.load(MODEL_FILE)
+        if bundle["data_hash"] == data_hash:
+            model, metrics = bundle["model"], bundle["metrics"]
+        else:
+            st.warning("CSV đã thay đổi. Hãy chạy lại python train_model.py.")
+    except (OSError, ValueError, KeyError, EOFError, ImportError) as error:
+        st.warning(f"Không thể mở mô hình đã lưu. Hãy huấn luyện lại. {error}")
 
 if page == '🏠 Tổng quan':
 
@@ -106,7 +158,7 @@ if page == '🏠 Tổng quan':
         # 2. Hiển thị các thẻ thống kê
         c1, c2, c3, c4 = st.columns(4)
 
-        c1.metric("👥 Tổng sinh viên", total)
+        c1.metric("👥 Tổng mẫu", total)
 
         c2.metric(
             "🔴 Mức thấp",
@@ -157,7 +209,7 @@ if page == '🏠 Tổng quan':
 
             st.plotly_chart(
                 fig,
-                use_container_width=True
+                width="stretch"
             )
 
         with right:
@@ -188,7 +240,7 @@ if page == '🏠 Tổng quan':
 
             st.plotly_chart(
                 fig2,
-                use_container_width=True
+                width="stretch"
             )
 
         st.divider()
@@ -198,7 +250,7 @@ if page == '🏠 Tổng quan':
 
         st.dataframe(
             df,
-            use_container_width=True,
+            width="stretch",
             hide_index=True
         )
 
@@ -284,7 +336,7 @@ elif page == '📊 Phân tích dữ liệu':
 
         st.info(
             f"Đang hiển thị {len(filtered_df)} "
-            f"trên tổng số {len(df)} sinh viên."
+            f"trên tổng số {len(df)} mẫu."
         )
 
         if filtered_df.empty:
@@ -301,7 +353,7 @@ elif page == '📊 Phân tích dữ liệu':
 
         c1, c2, c3, c4 = st.columns(4)
 
-        c1.metric("Tổng sinh viên", len(filtered_df))
+        c1.metric("Tổng mẫu", len(filtered_df))
         c2.metric("Mức thấp", counts.get("Thấp", 0))
         c3.metric("Trung bình", counts.get("Trung bình", 0))
         c4.metric("Mức cao", counts.get("Cao", 0))
@@ -336,7 +388,7 @@ elif page == '📊 Phân tích dữ liệu':
             }
         )
 
-        st.plotly_chart(fig1, use_container_width=True)
+        st.plotly_chart(fig1, width="stretch")
 
         # ==============================
         # 4. BIỂU ĐỒ THAM GIA CLB
@@ -344,76 +396,24 @@ elif page == '📊 Phân tích dữ liệu':
 
         st.subheader("2. Tham gia CLB và mức độ hoạt động")
 
-        club_chart = pd.crosstab(
-            filtered_df["Tham gia CLB"],
-            filtered_df["Mức độ tham gia"],
-            normalize="index"
-        ) * 100
+        st.plotly_chart(
+            chart_group_shares(filtered_df, "Tham gia CLB", list(CLUB.values())),
+            width="stretch",
+        )
 
-        fig2 = px.bar(
-            club_chart.reset_index().melt(
-                id_vars="Tham gia CLB",
-                var_name="Mức độ",
-                value_name="Tỷ lệ (%)"
+        st.subheader("3. Thời gian rảnh và mức độ tham gia")
+        st.plotly_chart(
+            chart_group_shares(
+                filtered_df, "Thời gian rảnh trung bình mỗi tuần", GROUPS["gio_ranh_tuan"]
             ),
-            x="Tham gia CLB",
-            y="Tỷ lệ (%)",
-            color="Mức độ",
-            barmode="stack"
+            width="stretch",
         )
 
-        st.plotly_chart(fig2, use_container_width=True)
-
-        # ==============================
-        # 5. BIỂU ĐỒ THỜI GIAN RẢNH
-        # ==============================
-
-        st.subheader(
-            "3. Thời gian rảnh và mức độ tham gia"
+        st.subheader("4. Mức độ quan tâm và mức độ tham gia")
+        st.plotly_chart(
+            chart_group_shares(filtered_df, "Mức độ quan tâm", GROUPS["muc_quan_tam"]),
+            width="stretch",
         )
-
-        fig3 = px.box(
-            filtered_df,
-            x="Mức độ tham gia",
-            y="Thời gian rảnh trung bình mỗi tuần",
-            color="Mức độ tham gia",
-            category_orders={
-                "Mức độ tham gia": [
-                    "Thấp", "Trung bình", "Cao"
-                ]
-            }
-        )
-
-        st.plotly_chart(fig3, use_container_width=True)
-
-        # ==============================
-        # 6. BIỂU ĐỒ MỨC ĐỘ QUAN TÂM
-        # ==============================
-
-        st.subheader(
-            "4. Mức độ quan tâm và số hoạt động"
-        )
-
-        interest_chart = (
-            filtered_df.groupby("Mức độ quan tâm")[
-                "Số hoạt động trong 3 tháng"
-            ]
-            .mean()
-            .reset_index()
-        )
-
-        fig4 = px.line(
-            interest_chart,
-            x="Mức độ quan tâm",
-            y="Số hoạt động trong 3 tháng",
-            markers=True,
-            labels={
-                "Số hoạt động trong 3 tháng":
-                    "Số hoạt động trung bình"
-            }
-        )
-
-        st.plotly_chart(fig4, use_container_width=True)
 
         # ==============================
         # 7. SO SÁNH BẠN BÈ VÀ NHÀ TRƯỜNG
@@ -440,7 +440,7 @@ elif page == '📊 Phân tích dữ liệu':
             range_y=[0, 5]
         )
 
-        st.plotly_chart(fig5, use_container_width=True)
+        st.plotly_chart(fig5, width="stretch")
 
         # ==============================
         # 8. BẢNG DỮ LIỆU
@@ -450,7 +450,7 @@ elif page == '📊 Phân tích dữ liệu':
 
         st.dataframe(
             filtered_df,
-            use_container_width=True,
+            width="stretch",
             hide_index=True
         )
 
@@ -495,33 +495,10 @@ elif page == '🔮 Dự đoán':
                     value=20
                 )
 
-                gender = st.selectbox(
-                    "2. Giới tính",
-                    ["Nam", "Nữ", "Khác",
-                     "Không muốn trả lời"]
-                )
-
-                year = st.selectbox(
-                    "3. Năm học hiện tại",
-                    ["Năm 1", "Năm 2", "Năm 3",
-                     "Năm 4", "Năm 5", "Khác"]
-                )
-
-                study = st.number_input(
-                    "4. Thời gian học mỗi ngày (giờ)",
-                    min_value=0.0,
-                    max_value=24.0,
-                    value=5.0,
-                    step=0.5
-                )
-
-                free = st.number_input(
-                    "5. Thời gian rảnh mỗi tuần (giờ)",
-                    min_value=0.0,
-                    max_value=168.0,
-                    value=12.0,
-                    step=1.0
-                )
+                gender = st.selectbox("2. Giới tính", GENDERS, index=1)
+                year = st.selectbox("3. Năm học hiện tại", GROUPS["nam_hoc"])
+                study = st.selectbox("4. Thời gian học mỗi ngày", GROUPS["gio_hoc_ngay"])
+                free = st.selectbox("5. Thời gian rảnh mỗi tuần", GROUPS["gio_ranh_tuan"])
 
             with c2:
                 st.subheader("🤝 Hoạt động xã hội")
@@ -541,34 +518,30 @@ elif page == '🔮 Dự đoán':
                     1, 5, 3
                 )
 
-                interest = st.slider(
-                    "9. Mức quan tâm hoạt động xã hội",
-                    1, 5, 3
-                )
+                interest = st.selectbox("9. Mức quan tâm hoạt động xã hội", GROUPS["muc_quan_tam"], index=2)
 
             submit = st.form_submit_button(
                 "🔮 DỰ ĐOÁN NGAY",
                 type="primary",
-                use_container_width=True
+                width="stretch"
             )
 
         if submit:
 
-            # Tạo dữ liệu đầu vào
-            input_data = pd.DataFrame([{
-                "Tuổi": age,
-                "Giới tính": gender,
-                "Năm học hiện tại": year,
-                "Thời gian học trung bình mỗi ngày": study,
-                "Thời gian rảnh trung bình mỗi tuần": free,
-                "Tham gia CLB": club,
-                "Khuyến khích bạn bè": friends,
-                "Hỗ trợ nhà trường": school,
-                "Mức độ quan tâm": interest
-            }])
-
-            # Dự đoán bằng Decision Tree
-            prediction = model.predict(input_data)[0]
+            # Dùng cùng quy ước mã hóa và thứ tự cột như tập huấn luyện.
+            row = {
+                "tuoi": age,
+                "nam_hoc": GROUPS["nam_hoc"].index(year) + 1,
+                "gio_hoc_ngay": GROUPS["gio_hoc_ngay"].index(study) + 1,
+                "gio_ranh_tuan": GROUPS["gio_ranh_tuan"].index(free) + 1,
+                "tham_gia_clb": int(club == "Có"),
+                "anh_huong_ban_be": friends,
+                "ho_tro_nha_truong": school,
+                "muc_quan_tam": GROUPS["muc_quan_tam"].index(interest) + 1,
+                **{f"gioi_tinh_{value}": int(value == gender) for value in GENDERS},
+            }
+            input_data = pd.DataFrame([row], columns=FEATURES)
+            prediction = LEVELS[model.predict(input_data)[0]]
 
             # Lấy xác suất dự đoán
             probabilities = model.predict_proba(
@@ -592,7 +565,7 @@ elif page == '🔮 Dự đoán':
 
             # Tạo bảng xác suất
             prob_df = pd.DataFrame({
-                "Mức độ": model.classes_,
+                "Mức độ": [LEVELS[code] for code in model.classes_],
                 "Xác suất": probabilities * 100
             })
 
@@ -624,7 +597,7 @@ elif page == '🔮 Dự đoán':
 
             st.plotly_chart(
                 fig,
-                use_container_width=True
+                width="stretch"
             )
 
             st.caption(
@@ -680,79 +653,58 @@ else:
         # SO SÁNH TRƯỚC VÀ SAU TỐI ƯU
         # =====================================
 
-        st.subheader("📈 So sánh mô hình trước và sau tối ưu")
+        st.subheader("📈 So sánh ba mô hình trên cùng tập kiểm tra")
 
-        # Lấy số liệu thực tế từ metrics.json, không nhập cứng.
-        model_comparison = metrics.get("model_comparison", {})
-        dummy_result = model_comparison.get("dummy")
-        baseline_result = model_comparison.get("baseline")
-        optimized_result = model_comparison.get("optimized")
+        comparison = metrics.get("comparison", {})
+        comparison_rows = []
+        for model_name in [
+            "DummyClassifier",
+            "Decision Tree ban dau",
+            "Decision Tree toi uu"
+        ]:
+            result = comparison.get(model_name)
+            if result:
+                comparison_rows.append({
+                    "Mô hình": model_name.replace("ban dau", "ban đầu").replace("toi uu", "tối ưu"),
+                    "Accuracy (%)": result.get("accuracy", 0) * 100,
+                    "F1 Macro (%)": result.get("f1_macro", 0) * 100
+                })
 
-        if baseline_result and optimized_result and dummy_result:
-            model_labels = {
-                "dummy": "DummyClassifier",
-                "baseline": "Decision Tree ban đầu",
-                "optimized": "Decision Tree tối ưu",
-            }
-            comparison_rows = []
-            for key, label in model_labels.items():
-                result = model_comparison[key]
-                comparison_rows.extend([
-                    {"Mô hình": label, "Chỉ số": "Accuracy huấn luyện", "Giá trị (%)": result["train_accuracy"] * 100},
-                    {"Mô hình": label, "Chỉ số": "Accuracy kiểm tra", "Giá trị (%)": result["test_accuracy"] * 100},
-                    {"Mô hình": label, "Chỉ số": "F1 Macro kiểm tra", "Giá trị (%)": result["test_f1_macro"] * 100},
-                    {"Mô hình": label, "Chỉ số": "Chênh lệch Accuracy", "Giá trị (%)": result["accuracy_gap"] * 100},
-                ])
-
+        if comparison_rows:
             comparison_df = pd.DataFrame(comparison_rows)
+            comparison_chart = comparison_df.melt(
+                id_vars="Mô hình",
+                var_name="Chỉ số",
+                value_name="Giá trị (%)"
+            )
             fig_comparison = px.bar(
-                comparison_df,
-                x="Chỉ số",
+                comparison_chart,
+                x="Mô hình",
                 y="Giá trị (%)",
-                color="Mô hình",
+                color="Chỉ số",
                 barmode="group",
-                text_auto=".2f",
-                color_discrete_map={
-                    "DummyClassifier": "#64748B",
-                    "Decision Tree ban đầu": "#F59E0B",
-                    "Decision Tree tối ưu": "#2563EB",
-                },
+                text_auto=".1f",
+                range_y=[0, 100]
             )
             fig_comparison.update_layout(
                 yaxis_title="Giá trị (%)",
                 xaxis_title="",
-                yaxis_range=[0, 100],
+                legend_title="Chỉ số đánh giá"
             )
-            st.plotly_chart(fig_comparison, use_container_width=True)
+            st.plotly_chart(fig_comparison, width="stretch")
+            st.dataframe(
+                comparison_df,
+                width="stretch",
+                hide_index=True
+            )
 
-            table_df = comparison_df.pivot(
-                index="Chỉ số", columns="Mô hình", values="Giá trị (%)"
-            ).round(2)
-            st.dataframe(table_df, use_container_width=True)
-
-            accuracy_change = (
-                optimized_result["test_accuracy"] - baseline_result["test_accuracy"]
-            ) * 100
-            gap_change = (
-                optimized_result["accuracy_gap"] - baseline_result["accuracy_gap"]
-            ) * 100
+        if comparison:
             st.info(
-                f"Accuracy kiểm tra thay đổi {accuracy_change:+.2f} điểm phần trăm; "
-                f"chênh lệch huấn luyện–kiểm tra thay đổi {gap_change:+.2f} điểm phần trăm "
-                "so với Decision Tree ban đầu. "
-                "Cần xem thêm F1 Macro và kết quả DummyClassifier để đánh giá."
-            )
-            optimization = metrics.get("optimization", {})
-            if optimization:
-                st.caption(
-                    f"F1 Macro kiểm định chéo: {optimization['cv_f1_macro']:.2%} "
-                    f"({optimization['cv_folds']} folds). "
-                    f"Tham số tốt nhất: {optimization['best_params']}"
-                )
-        else:
-            st.warning(
-                "Chưa có số liệu so sánh tự động. Hãy chạy lại "
-                "`python train_model.py` bằng file huấn luyện mới để cập nhật metrics.json."
+                f"Decision Tree tối ưu: Accuracy huấn luyện "
+                f"{comparison.get('optimized_train_accuracy', 0):.1%}; "
+                f"Accuracy kiểm tra {comparison.get('optimized_test_accuracy', 0):.1%}; "
+                f"chênh lệch {comparison.get('optimized_gap', 0):.1%}. "
+                f"F1 Macro kiểm định chéo: {comparison.get('cv_f1_macro', 0):.1%}."
             )
 
         st.divider()
@@ -822,7 +774,7 @@ else:
 
         st.plotly_chart(
             fig_cm,
-            use_container_width=True
+            width="stretch"
         )
 
         st.caption(
@@ -858,7 +810,7 @@ else:
 
         st.dataframe(
             detail_df,
-            use_container_width=True,
+            width="stretch",
             hide_index=True
         )
 
@@ -883,7 +835,7 @@ else:
 
         st.plotly_chart(
             fig_detail,
-            use_container_width=True
+            width="stretch"
         )
 
         st.divider()
@@ -896,17 +848,8 @@ else:
             "⭐ Mức độ quan trọng của các thuộc tính"
         )
 
-        # Lấy tên thuộc tính sau tiền xử lý
-        feature_names = (
-            model.named_steps["prep"]
-            .get_feature_names_out()
-        )
-
-        # Lấy mức độ quan trọng từ cây quyết định
-        importance_values = (
-            model.named_steps["tree"]
-            .feature_importances_
-        )
+        feature_names = model.feature_names_in_
+        importance_values = model.feature_importances_
 
         importance_df = pd.DataFrame({
             "Thuộc tính": feature_names,
@@ -936,7 +879,7 @@ else:
 
         st.plotly_chart(
             fig_imp,
-            use_container_width=True
+            width="stretch"
         )
 
         st.caption(
@@ -966,9 +909,9 @@ else:
         )
 
         plot_tree(
-            model.named_steps["tree"],
+            model,
             feature_names=feature_names,
-            class_names=list(model.classes_),
+            class_names=[LEVELS[code] for code in model.classes_],
             filled=True,
             rounded=True,
             fontsize=8,
@@ -1018,9 +961,9 @@ else:
         )
 
         st.caption(
-            "Nếu dữ liệu huấn luyện là dữ liệu giả lập, "
-            "các kết quả đánh giá chỉ có ý nghĩa "
-            "thử nghiệm, chưa phản ánh hiệu quả "
-            "trên dữ liệu khảo sát thực tế."
+            "Kết quả đánh giá được tính từ tập kiểm tra tách riêng "
+            "trong bộ dữ liệu giả lập đã làm sạch và mã hóa. "
+            "Kết quả chỉ phản ánh bộ dữ liệu hiện có, không bảo đảm "
+            "khả năng khái quát cho mọi sinh viên."
         )
 
