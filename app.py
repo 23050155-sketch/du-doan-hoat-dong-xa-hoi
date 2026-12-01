@@ -4,6 +4,9 @@ import streamlit as st
 import plotly.express as px
 import matplotlib.pyplot as plt
 from sklearn.tree import plot_tree
+from sklearn.inspection import permutation_importance
+from sklearn.feature_selection import mutual_info_classif
+from sklearn.model_selection import StratifiedGroupKFold
 import numpy as np
 import plotly.graph_objects as go
 
@@ -53,11 +56,11 @@ st.markdown(
 
 st.caption(
     "Dashboard tương tác | Machine Learning | "
-    "Decision Tree Classification"
+    "So sánh nhiều thuật toán phân loại"
 )
 
 st.caption(
-    "Nguồn dữ liệu: Mẫu giả lập theo bảng hỏi, đã làm sạch và mã hóa."
+    "Nguồn dữ liệu: Bộ dữ liệu theo bảng hỏi, đã làm sạch và mã hóa. Nguồn gốc cần được xác nhận trong báo cáo."
 )
 
 st.divider()
@@ -80,14 +83,16 @@ with st.sidebar:
             "🏠 Tổng quan",
             "📊 Phân tích dữ liệu",
             "🔮 Dự đoán",
-            "🌳 Đánh giá mô hình"
+            "🌳 Đánh giá mô hình",
+            "📈 So sánh mô hình",
+            "ℹ️ Giới thiệu"
         ]
     )
 
     st.divider()
 
     st.markdown("**Thông tin hệ thống**")
-    st.caption("Thuật toán: Decision Tree")
+    st.caption("Mặc định: mô hình tốt nhất theo CV")
     st.caption("Đầu vào: 9 câu hỏi, mã hóa thành 11 cột")
     st.caption("Nhãn dự đoán: 3")
 
@@ -124,15 +129,18 @@ df = pd.DataFrame({
 })
 
 model = metrics = None
-if page in ("🔮 Dự đoán", "🌳 Đánh giá mô hình") and MODEL_FILE.exists():
+if page in ("🔮 Dự đoán", "🌳 Đánh giá mô hình", "📈 So sánh mô hình"):
+    choice = st.sidebar.selectbox("Mô hình sử dụng", ["Tốt nhất theo CV", "Decision Tree"], accept_new_options=False, filter_mode=None)
+    path = BASE / "best_model.joblib" if choice == "Tốt nhất theo CV" else MODEL_FILE
     try:
-        bundle = joblib.load(MODEL_FILE)
+        bundle = joblib.load(path)
         if bundle["data_hash"] == data_hash:
             model, metrics = bundle["model"], bundle["metrics"]
+            st.sidebar.caption(metrics["best_model"])
         else:
             st.warning("CSV đã thay đổi. Hãy chạy lại python train_model.py.")
-    except (OSError, ValueError, KeyError, EOFError, ImportError) as error:
-        st.warning(f"Không thể mở mô hình đã lưu. Hãy huấn luyện lại. {error}")
+    except Exception as error:
+        st.warning(f"Không thể mở mô hình. Hãy huấn luyện lại trong cùng môi trường Python. {error}")
 
 if page == '🏠 Tổng quan':
 
@@ -280,7 +288,9 @@ elif page == '📊 Phân tích dữ liệu':
             )
             selected_year = st.selectbox(
                 "Năm học",
-                ["Tất cả"] + list(year_options)
+                ["Tất cả"] + list(year_options),
+                accept_new_options=False,
+                filter_mode=None
             )
 
         with c2:
@@ -289,13 +299,17 @@ elif page == '📊 Phân tích dữ liệu':
             )
             selected_club = st.selectbox(
                 "Tham gia CLB",
-                ["Tất cả"] + list(club_options)
+                ["Tất cả"] + list(club_options),
+                accept_new_options=False,
+                filter_mode=None
             )
 
         with c3:
             selected_level = st.selectbox(
                 "Mức độ tham gia",
-                ["Tất cả", "Thấp", "Trung bình", "Cao"]
+                ["Tất cả", "Thấp", "Trung bình", "Cao"],
+                accept_new_options=False,
+                filter_mode=None
             )
             
         
@@ -306,7 +320,9 @@ elif page == '📊 Phân tích dữ liệu':
 
             selected_gender = st.selectbox(
                 "Giới tính",
-                ["Tất cả"] + list(gender_options)
+                ["Tất cả"] + list(gender_options),
+                accept_new_options=False,
+                filter_mode=None
             )
 
 
@@ -466,6 +482,79 @@ elif page == '📊 Phân tích dữ liệu':
             mime="text/csv"
         )
 
+    st.divider()
+    st.subheader("Phân tích liên hệ giữa các thuộc tính (toàn bộ dữ liệu)")
+    corr = numeric_df.corr(method="spearman")
+    st.plotly_chart(px.imshow(corr, color_continuous_scale="RdBu_r", zmin=-1, zmax=1, text_auto=".2f"), width="stretch")
+    st.caption("Tương quan Spearman trên mã số; các cột giới tính là biến nhị phân. Không suy ra quan hệ nhân quả.")
+    mi = mutual_info_classif(numeric_df[FEATURES], numeric_df[TARGET], discrete_features=True, random_state=42)
+    mi_df = pd.DataFrame({"Thuộc tính": FEATURES, "Mutual Information": mi}).sort_values("Mutual Information")
+    st.plotly_chart(px.bar(mi_df, x="Mutual Information", y="Thuộc tính", orientation="h"), width="stretch")
+    st.caption("Phân tích khám phá, không dùng để lựa chọn đặc trưng sau khi xem tập Test.")
+
+elif page == "📈 So sánh mô hình":
+    st.header("So sánh các thuật toán")
+    if metrics is None:
+        st.warning("Cần mô hình đồng bộ với CSV.")
+    else:
+        rows = [{"Mô hình": name, "CV F1-Macro": v["cv_f1_macro"], "Accuracy Test": v["accuracy"], "F1-Macro Test": v["f1_macro"], "Tham số": str(v.get("best_params", {}))} for name,v in metrics["comparison"].items() if isinstance(v, dict) and "cv_f1_macro" in v]
+        table = pd.DataFrame(rows).sort_values("CV F1-Macro", ascending=False)
+        st.success(f"Mô hình được chọn theo CV: {metrics['selected_by_cv']}")
+        st.dataframe(table, hide_index=True, width="stretch")
+        st.plotly_chart(px.bar(table.melt(id_vars="Mô hình", value_vars=["CV F1-Macro", "Accuracy Test", "F1-Macro Test"], var_name="Chỉ số"), x="Mô hình", y="value", color="Chỉ số", barmode="group", range_y=[0,1]), width="stretch")
+        st.caption("Chọn mô hình theo CV trên tập huấn luyện, không theo kết quả Test.")
+        st.download_button("Tải bảng so sánh", table.to_csv(index=False).encode("utf-8-sig"), "model_comparison.csv", "text/csv")
+
+elif page == "ℹ️ Giới thiệu":
+    st.header("ℹ️ GIỚI THIỆU ĐỀ TÀI")
+    st.subheader("Dự đoán mức độ tham gia hoạt động xã hội của sinh viên")
+    st.write("Môn học: Khoa học dữ liệu và ứng dụng | Lĩnh vực: Hoạt động xã hội")
+    st.divider()
+    st.subheader("👥 Bảng phân công nhiệm vụ")
+    st.dataframe(pd.DataFrame([
+        {"MSSV": "23050142", "Họ và tên": "Hồ Chanh Phát", "Vai trò": "Data Engineer", "Nhiệm vụ chính": "Thu thập, làm sạch, chuẩn hóa, mã hóa và tiền xử lý dữ liệu khảo sát."},
+        {"MSSV": "23050181", "Họ và tên": "Nguyễn Quang Hoài Đức", "Vai trò": "Data Analyst", "Nhiệm vụ chính": "Phân tích, khai phá, trực quan hóa dữ liệu và xây dựng Dashboard thống kê."},
+        {"MSSV": "23050155", "Họ và tên": "Bùi Anh Dũng", "Vai trò": "Machine Learning Engineer", "Nhiệm vụ chính": "Xây dựng, huấn luyện, đánh giá mô hình học máy và triển khai ứng dụng dự đoán."},
+    ]), hide_index=True, width="stretch")
+    st.divider()
+    st.subheader("🎯 Mục tiêu nghiên cứu")
+    st.markdown("- Khám phá các yếu tố liên quan đến mức độ tham gia hoạt động xã hội.\n- So sánh các thuật toán phân loại và lựa chọn mô hình theo F1-Macro kiểm định chéo.\n- Xây dựng ứng dụng trực quan hóa và dự đoán mức độ tham gia.")
+    st.subheader("📊 Bộ dữ liệu")
+    c1, c2, c3 = st.columns(3)
+    c1.metric("Số mẫu", f"{len(numeric_df):,}")
+    c2.metric("Câu hỏi đầu vào", 9)
+    c3.metric("Nhãn phân loại", len(LEVELS))
+    st.dataframe(pd.DataFrame({"Mức độ": ["Thấp", "Trung bình", "Cao"], "Số hoạt động": ["0–2", "3–4", "Từ 5"]}), hide_index=True, width="stretch")
+    st.caption("Ngưỡng phân loại là quy ước của đề tài. Nguồn gốc dữ liệu cần được xác nhận trong báo cáo.")
+    st.divider()
+    st.subheader("🔄 Quy trình thực hiện")
+    steps = ["Thu thập dữ liệu", "Làm sạch và mã hóa", "Phân tích và trực quan hóa", "Huấn luyện và tối ưu", "So sánh và đánh giá", "Triển khai Streamlit"]
+    for i, step in enumerate(steps, 1):
+        st.markdown(f"**{i}. {step}**")
+    st.divider()
+    st.subheader("🏆 Kết quả đạt được")
+    try:
+        intro_bundle = joblib.load(BASE / "best_model.joblib")
+        if intro_bundle["data_hash"] != data_hash:
+            st.warning("Mô hình chưa đồng bộ với dữ liệu hiện tại.")
+        else:
+            intro_metrics = intro_bundle["metrics"]
+            st.write(f"Mô hình được lựa chọn theo CV: **{intro_metrics['selected_by_cv']}**")
+            comparisons = intro_metrics["comparison"]
+            selected = comparisons[intro_metrics["selected_by_cv"]]
+            c1, c2, c3 = st.columns(3)
+            c1.metric("Số mô hình học máy", sum(isinstance(v, dict) and "cv_f1_macro" in v for v in comparisons.values()))
+            c2.metric("Accuracy Test", f"{selected['accuracy']:.2%}")
+            c3.metric("F1-Macro Test", f"{selected['f1_macro']:.2%}")
+            st.caption(f"CV F1-Macro: {selected['cv_f1_macro']:.2%}")
+    except Exception:
+        st.info("Chưa có kết quả mô hình đồng bộ. Hãy kiểm tra file best_model.joblib.")
+    st.divider()
+    st.subheader("💻 Công nghệ sử dụng")
+    st.write("Python · Pandas · NumPy · Scikit-learn · Streamlit · Plotly · Matplotlib · Joblib")
+    st.subheader("📌 Hạn chế và hướng phát triển")
+    st.write("Dữ liệu khảo sát cắt ngang không chứng minh khả năng dự báo tương lai. Kết quả cần kiểm chứng trên khảo sát độc lập. Có thể mở rộng phạm vi khảo sát và đánh giá khả năng khái quát của mô hình.")
+
 elif page == '🔮 Dự đoán':
 
     st.header("🔮 DỰ ĐOÁN MỨC ĐỘ THAM GIA")
@@ -490,35 +579,57 @@ elif page == '🔮 Dự đoán':
 
                 age = st.number_input(
                     "1. Tuổi",
-                    min_value=15,
-                    max_value=80,
-                    value=20
+                    min_value=int(numeric_df["tuoi"].min()),
+                    max_value=int(numeric_df["tuoi"].max()),
+                    value=int(numeric_df["tuoi"].median())
                 )
 
-                gender = st.selectbox("2. Giới tính", GENDERS, index=1)
-                year = st.selectbox("3. Năm học hiện tại", GROUPS["nam_hoc"])
-                study = st.selectbox("4. Thời gian học mỗi ngày", GROUPS["gio_hoc_ngay"])
-                free = st.selectbox("5. Thời gian rảnh mỗi tuần", GROUPS["gio_ranh_tuan"])
+                gender = st.selectbox("2. Giới tính", GENDERS, index=1, accept_new_options=False, filter_mode=None)
+                year = st.selectbox("3. Năm học hiện tại", GROUPS["nam_hoc"], accept_new_options=False, filter_mode=None)
+                study = st.selectbox("4. Thời gian học mỗi ngày", GROUPS["gio_hoc_ngay"], accept_new_options=False, filter_mode=None)
+                free = st.selectbox("5. Thời gian rảnh mỗi tuần", GROUPS["gio_ranh_tuan"], accept_new_options=False, filter_mode=None)
 
             with c2:
                 st.subheader("🤝 Hoạt động xã hội")
 
                 club = st.selectbox(
                     "6. Có tham gia CLB, Đoàn, Hội?",
-                    ["Có", "Không"]
+                    ["Có", "Không"],
+                    accept_new_options=False,
+                    filter_mode=None
                 )
 
-                friends = st.slider(
+                friends = st.selectbox(
                     "7. Mức khuyến khích của bạn bè",
-                    1, 5, 3
+                    options=[1, 2, 3, 4, 5],
+                    index=2,
+                    format_func=lambda x: {
+                        1: "Không ảnh hưởng",
+                        2: "Ít ảnh hưởng",
+                        3: "Ảnh hưởng trung bình",
+                        4: "Ảnh hưởng nhiều",
+                        5: "Ảnh hưởng rất nhiều"
+                    }[x],
+                    accept_new_options=False,
+                    filter_mode=None
                 )
 
-                school = st.slider(
+                school = st.selectbox(
                     "8. Mức hỗ trợ của nhà trường",
-                    1, 5, 3
+                    options=[1, 2, 3, 4, 5],
+                    index=2,
+                    format_func=lambda x: {
+                        1: "Không hỗ trợ",
+                        2: "Ít hỗ trợ",
+                        3: "Hỗ trợ trung bình",
+                        4: "Hỗ trợ nhiều",
+                        5: "Hỗ trợ rất nhiều"
+                    }[x],
+                    accept_new_options=False,
+                    filter_mode=None
                 )
 
-                interest = st.selectbox("9. Mức quan tâm hoạt động xã hội", GROUPS["muc_quan_tam"], index=2)
+                interest = st.selectbox("9. Mức quan tâm hoạt động xã hội", GROUPS["muc_quan_tam"], index=2, accept_new_options=False, filter_mode=None)
 
             submit = st.form_submit_button(
                 "🔮 DỰ ĐOÁN NGAY",
@@ -602,7 +713,7 @@ elif page == '🔮 Dự đoán':
 
             st.caption(
                 "Đây là xác suất ước lượng từ mô hình "
-                "Decision Tree, không phải độ chắc chắn "
+                "mô hình, không phải độ chắc chắn "
                 "tuyệt đối của kết quả."
             )
 
@@ -631,10 +742,10 @@ elif page == '🔮 Dự đoán':
                 )
 
 else:
-    st.header("🌳 ĐÁNH GIÁ MÔ HÌNH DECISION TREE")
+    st.header("ĐÁNH GIÁ MÔ HÌNH")
 
     st.write(
-        "Đánh giá hiệu quả của thuật toán Decision Tree "
+        "Đánh giá hiệu quả của thuật toán được chọn "
         "trong việc dự đoán mức độ tham gia hoạt động xã hội."
     )
 
@@ -650,22 +761,18 @@ else:
         # =====================================
         
         # =====================================
-        # SO SÁNH TRƯỚC VÀ SAU TỐI ƯU
+        # # SO SÁNH 3 MÔ HÌNH HỌC MÁY
         # =====================================
 
-        st.subheader("📈 So sánh ba mô hình trên cùng tập kiểm tra")
+        st.subheader("📈 So sánh các mô hình trên cùng tập kiểm tra")
 
         comparison = metrics.get("comparison", {})
         comparison_rows = []
-        for model_name in [
-            "DummyClassifier",
-            "Decision Tree ban dau",
-            "Decision Tree toi uu"
-        ]:
+        for model_name in comparison:
             result = comparison.get(model_name)
-            if result:
+            if isinstance(result, dict):
                 comparison_rows.append({
-                    "Mô hình": model_name.replace("ban dau", "ban đầu").replace("toi uu", "tối ưu"),
+                    "Mô hình": model_name,
                     "Accuracy (%)": result.get("accuracy", 0) * 100,
                     "F1 Macro (%)": result.get("f1_macro", 0) * 100
                 })
@@ -700,7 +807,7 @@ else:
 
         if comparison:
             st.info(
-                f"Decision Tree tối ưu: Accuracy huấn luyện "
+                f"{metrics['best_model']}: Accuracy huấn luyện "
                 f"{comparison.get('optimized_train_accuracy', 0):.1%}; "
                 f"Accuracy kiểm tra {comparison.get('optimized_test_accuracy', 0):.1%}; "
                 f"chênh lệch {comparison.get('optimized_gap', 0):.1%}. "
@@ -848,85 +955,24 @@ else:
             "⭐ Mức độ quan trọng của các thuộc tính"
         )
 
-        feature_names = model.feature_names_in_
-        importance_values = model.feature_importances_
-
-        importance_df = pd.DataFrame({
-            "Thuộc tính": feature_names,
-            "Độ quan trọng": importance_values
-        })
-
-        importance_df = importance_df.sort_values(
-            "Độ quan trọng",
-            ascending=False
-        )
-
-        fig_imp = px.bar(
-            importance_df.head(15),
-            x="Độ quan trọng",
-            y="Thuộc tính",
-            orientation="h",
-            color="Độ quan trọng",
-            color_continuous_scale="Blues"
-        )
-
-        fig_imp.update_layout(
-            yaxis={
-                "categoryorder": "total ascending"
-            },
-            height=500
-        )
-
-        st.plotly_chart(
-            fig_imp,
-            width="stretch"
-        )
-
-        st.caption(
-            "Feature Importance cho biết thuộc tính "
-            "được cây quyết định sử dụng nhiều đến mức nào "
-            "để phân chia dữ liệu. Đây không phải bằng chứng "
-            "về quan hệ nguyên nhân - kết quả."
-        )
-
-        st.divider()
-
-        # =====================================
-        # 5. SƠ ĐỒ CÂY QUYẾT ĐỊNH
-        # =====================================
-
-        st.subheader("🌳 Sơ đồ cây quyết định")
-
-        depth = st.slider(
-            "Số tầng cây muốn hiển thị",
-            min_value=1,
-            max_value=5,
-            value=3
-        )
-
-        fig_tree, ax = plt.subplots(
-            figsize=(20, 9)
-        )
-
-        plot_tree(
-            model,
-            feature_names=feature_names,
-            class_names=[LEVELS[code] for code in model.classes_],
-            filled=True,
-            rounded=True,
-            fontsize=8,
-            max_depth=depth,
-            ax=ax
-        )
-
-        st.pyplot(fig_tree)
-
-        plt.close(fig_tree)
-
-        st.caption(
-            "Sơ đồ hiển thị các điều kiện phân nhánh "
-            "mà Decision Tree sử dụng để dự đoán."
-        )
+        X = numeric_df[FEATURES]
+        y = numeric_df[TARGET]
+        groups = pd.util.hash_pandas_object(X, index=False)
+        _, te = next(StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42).split(X, y, groups))
+        if metrics.get("split_method") == "StratifiedGroupKFold" and len(te) == metrics["test_size"]:
+            result = permutation_importance(model, X.iloc[te], y.iloc[te], scoring="f1_macro", n_repeats=5, random_state=42)
+            importance_df = pd.DataFrame({"Thuộc tính": FEATURES, "Độ quan trọng": result.importances_mean}).sort_values("Độ quan trọng")
+            st.plotly_chart(px.bar(importance_df, x="Độ quan trọng", y="Thuộc tính", orientation="h"), width="stretch")
+            st.caption("Permutation Importance trên tập Test: mức giảm F1-Macro khi xáo trộn từng cột. Giá trị âm có thể xuất hiện; không suy ra nhân quả.")
+        if hasattr(model, "tree_"):
+            st.subheader("Sơ đồ cây quyết định")
+            depth = st.slider("Số tầng cây muốn hiển thị", 1, 5, 3)
+            fig_tree, ax = plt.subplots(figsize=(20, 9))
+            plot_tree(model, feature_names=FEATURES, class_names=[LEVELS[code] for code in model.classes_], filled=True, rounded=True, fontsize=8, max_depth=depth, ax=ax)
+            st.pyplot(fig_tree)
+            plt.close(fig_tree)
+        else:
+            st.info("Chọn Decision Tree ở thanh bên để xem sơ đồ cây.")
 
         st.divider()
 
@@ -962,7 +1008,7 @@ else:
 
         st.caption(
             "Kết quả đánh giá được tính từ tập kiểm tra tách riêng "
-            "trong bộ dữ liệu giả lập đã làm sạch và mã hóa. "
+            "trong bộ dữ liệu đã làm sạch và mã hóa. "
             "Kết quả chỉ phản ánh bộ dữ liệu hiện có, không bảo đảm "
             "khả năng khái quát cho mọi sinh viên."
         )

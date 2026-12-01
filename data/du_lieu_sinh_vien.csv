@@ -1,0 +1,1249 @@
+﻿1. Bạn hiện tại bao nhiêu tuổi?,2. Giới tính của bạn là gì?,3. Bạn hiện đang học năm mấy?,4. Trung bình mỗi ngày bạn dành bao nhiêu thời gian cho việc học?,5. Trung bình mỗi tuần bạn có bao nhiêu thời gian rảnh?,"6. Bạn có đang tham gia câu lạc bộ, Đoàn, Hội hoặc đội nhóm sinh viên không? *",7. Bạn bè ảnh hưởng hoặc khuyến khích bạn tham gia hoạt động xã hội ở mức độ nào?,8. Nhà trường tạo điều kiện và hỗ trợ bạn tham gia các hoạt động xã hội ở mức độ nào?,9. Bạn quan tâm đến các hoạt động xã hội ở mức độ nào?,"10. Trong 3 tháng gần đây, bạn đã tham gia bao nhiêu hoạt động xã hội?"
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,3
+23,Nữ,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,3
+21,Nam,Năm 4,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,3
+22,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,2
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ rất nhiều,Không quan tâm,1
+21,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+21,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,2
+24,Nam,Năm 4,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+17,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm  trung bình,0
+23,Nam,Năm 4 trở lên,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,2
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm nhiều,5
+21,Nam,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm  trung bình,5
+22,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,3
+21,Nữ,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Ít quan tâm,1
+18,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,6
+21,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,6
+20,Nam,Năm 4,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,1
+23,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Không hỗ trợ,Ít quan tâm,5
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Ít quan tâm,2
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,5
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+18,Nữ,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,0
+18,Nam,Năm 1,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,4
+20,Nữ,Năm 3,Dưới 2 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+21,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,3
+19,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,6
+19,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,5
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,3
+18,Nữ,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,2
+22,Nữ,Năm 4 trở lên,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+19,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Không quan tâm,1
+21,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,5
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,1
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,5
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+19,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Ít quan tâm,3
+23,Nữ,Năm 3,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+21,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm  trung bình,4
+21,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,7
+20,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,7
+20,Nam,Năm 3,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,3
+22,Nữ,Năm 4,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm  trung bình,3
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,5
+19,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,4
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,4
+20,Nam,Năm 3,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,3
+20,Nữ,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm rất nhiều,7
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,2
+24,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,7
+19,Nam,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ rất nhiều,Không quan tâm,3
+18,Nam,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm  trung bình,4
+19,Nữ,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,5
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm rất nhiều,5
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Không quan tâm,1
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,4
+21,Nam,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,1
+20,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm rất nhiều,7
+18,Nam,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Không hỗ trợ,Ít quan tâm,2
+20,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+19,Nam,Năm 2,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+20,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,2
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+20,Nữ,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm nhiều,3
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,0
+21,Nam,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,2
+21,Nam,Năm 3,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+18,Nữ,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm nhiều,5
+21,Nữ,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+22,Nữ,Năm 4 trở lên,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,1
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Không hỗ trợ,Ít quan tâm,2
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,0
+23,Nữ,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+21,Nam,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+19,Nữ,Năm 2,Trên 6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,7
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+21,Nữ,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,4
+20,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+18,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Không hỗ trợ,Ít quan tâm,2
+20,Nữ,Năm 3,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm nhiều,6
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+20,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,5
+19,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,4
+21,Nam,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,3
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+19,Nam,Năm 2,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,2
+19,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm  trung bình,2
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Ít quan tâm,0
+20,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,9
+22,Nam,Năm 4,Dưới 2 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+22,Nữ,Năm 4 trở lên,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,5
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Không quan tâm,1
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+20,Nữ,Năm 3,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm nhiều,3
+20,Nữ,Năm 2,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm  trung bình,1
+20,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,2
+22,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm nhiều,6
+21,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,6
+18,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+21,Nữ,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,3
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,6
+21,Nam,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+19,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm  trung bình,2
+20,Nam,Năm 2,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+21,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,6
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm  trung bình,6
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm nhiều,4
+18,Nữ,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+20,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,5
+22,Nữ,Năm 4 trở lên,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,5
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,6
+20,Nữ,Năm 2,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,2
+20,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,5
+22,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,3
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,0
+21,Nam,Năm 3,Dưới 2 giờ/ngày,5–10 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,1
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,2
+21,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,5
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm  trung bình,3
+21,Nam,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Ít quan tâm,2
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,1
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm rất nhiều,8
+19,Nam,Năm 2,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,3
+20,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,7
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+21,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+20,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,4
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,1
+21,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,3
+23,Nam,Năm 4 trở lên,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,6
+23,Nữ,Năm 4 trở lên,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,1
+21,Nữ,Năm 1,Dưới 2 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,1
+21,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,1
+20,Nữ,Năm 3,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,4
+19,Nữ,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,5
+19,Nữ,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,1
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Ít quan tâm,2
+18,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,5
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,6
+17,Nam,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,1
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,6
+20,Nam,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,5
+22,Nữ,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm rất nhiều,5
+22,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Ít quan tâm,4
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+19,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,3
+20,Nam,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Ít quan tâm,2
+18,Nam,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,1
+19,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,5
+18,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,4
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,0
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Không ảnh hưởng,Ít hỗ trợ,Không quan tâm,1
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm rất nhiều,6
+21,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+19,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,4
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+20,Nam,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Ít quan tâm,4
+20,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+19,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,6
+19,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Không hỗ trợ,Quan tâm rất nhiều,6
+19,Nam,Năm 2,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+21,Nữ,Năm 4,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,1
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Không hỗ trợ,Quan tâm  trung bình,2
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+23,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,2
+21,Khác,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,4
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,3
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm  trung bình,3
+20,Nữ,Năm 3,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,2
+23,Nữ,Năm 4 trở lên,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,4
+19,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,7
+20,Nam,Năm 2,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,3
+18,Nam,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+23,Nam,Năm 3,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Không ảnh hưởng,Ít hỗ trợ,Ít quan tâm,1
+20,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Ít quan tâm,4
+22,Nữ,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+20,Nam,Năm 3,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+23,Nữ,Năm 3,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+19,Nữ,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,2
+22,Nam,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Ít quan tâm,5
+18,Nữ,Năm 1,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Không ảnh hưởng,Không hỗ trợ,Ít quan tâm,3
+22,Nam,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng rất nhiều,Không hỗ trợ,Quan tâm nhiều,2
+22,Nam,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm nhiều,5
+20,Nam,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm nhiều,6
+20,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Ít quan tâm,2
+21,Nam,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,0
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,7
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,5
+20,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm  trung bình,4
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,3
+18,Nam,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,1
+18,Nam,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,3
+19,Nữ,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,7
+21,Nam,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,2
+20,Nam,Năm 3,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,2
+19,Nữ,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,0
+19,Nam,Năm 2,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,0
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+17,Nữ,Năm 1,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+20,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,5
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm nhiều,6
+21,Nam,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm nhiều,5
+19,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+21,Nữ,Năm 4 trở lên,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,5
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Không hỗ trợ,Quan tâm  trung bình,0
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,4
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,0
+21,Nam,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,4
+20,Nam,Năm 3,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,2
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+17,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,7
+22,Nam,Năm 4 trở lên,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm rất nhiều,6
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,4
+17,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,7
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+18,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,5
+20,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,5
+21,Nam,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,3
+20,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Không quan tâm,0
+20,Nam,Năm 2,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Không quan tâm,2
+22,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,2
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm  trung bình,5
+19,Khác,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,5
+19,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,5
+21,Nam,Năm 4,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,1
+19,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,6
+20,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+18,Nữ,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm nhiều,3
+18,Nam,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,3
+17,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+21,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,5
+19,Nam,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,8
+19,Nữ,Năm 1,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Ít quan tâm,2
+20,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,6
+22,Nam,Năm 4 trở lên,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,5
+22,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,3
+20,Nam,Năm 2,Dưới 2 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,2
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,7
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm  trung bình,4
+20,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,1
+20,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,3
+23,Nam,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,5
+22,Nữ,Năm 3,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Ít quan tâm,1
+21,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm rất nhiều,5
+20,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+21,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,7
+21,Nữ,Năm 4 trở lên,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+19,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,2
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Ít quan tâm,3
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,4
+21,Nam,Năm 4,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,4
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Không quan tâm,1
+21,Nam,Năm 4,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,6
+20,Nữ,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Không quan tâm,3
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,3
+23,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+19,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Không hỗ trợ,Ít quan tâm,3
+19,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Không quan tâm,3
+19,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm  trung bình,7
+21,Nữ,Năm 4,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,5
+20,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,4
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm  trung bình,4
+23,Nam,Năm 4 trở lên,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm rất nhiều,4
+21,Nữ,Năm 4,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,0
+24,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,6
+21,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Không hỗ trợ,Không quan tâm,0
+21,Nam,Năm 4,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,1
+20,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,2
+24,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,2
+18,Khác,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,6
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,5
+19,Nam,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Không quan tâm,0
+17,Nữ,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,3
+22,Nam,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+22,Nữ,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,4
+20,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,5
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Không ảnh hưởng,Không hỗ trợ,Quan tâm  trung bình,3
+21,Nữ,Năm 4,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+18,Nam,Năm 1,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Không hỗ trợ,Ít quan tâm,0
+19,Nam,Năm 2,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,9
+19,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,6
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Không quan tâm,3
+21,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,2
+21,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,4
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,5
+20,Nam,Năm 3,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+20,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+18,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+21,Nữ,Năm 4,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,5
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,4
+19,Nam,Năm 1,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,4
+22,Nữ,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,1
+21,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,4
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,8
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,5
+18,Khác,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,5
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Không ảnh hưởng,Ít hỗ trợ,Không quan tâm,3
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,3
+18,Nữ,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,3
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+20,Nam,Năm 3,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,2
+18,Nữ,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+21,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Ít quan tâm,3
+21,Nam,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Không quan tâm,2
+20,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Ít quan tâm,4
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Không quan tâm,4
+22,Nam,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,3
+23,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,1
+21,Nữ,Năm 4,Trên 6 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,4
+19,Nữ,Năm 1,Dưới 2 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,0
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,0
+21,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,3
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,4
+21,Nữ,Năm 3,Dưới 2 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Không hỗ trợ,Ít quan tâm,3
+17,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,3
+20,Nữ,Năm 3,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm rất nhiều,5
+25,Nữ,Năm 4 trở lên,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Ít quan tâm,2
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm nhiều,4
+22,Nam,Năm 4 trở lên,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,1
+23,Nam,Năm 4 trở lên,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,3
+21,Nữ,Năm 4,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+23,Nữ,Năm 3,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm nhiều,5
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+20,Nam,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,6
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,3
+19,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,5
+19,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,4
+21,Khác,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,0
+19,Nữ,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+18,Nữ,Năm 1,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,0
+21,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,3
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+18,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,3
+19,Nữ,Năm 1,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm nhiều,5
+20,Nữ,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,4
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,6
+19,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,5
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,3
+22,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+22,Nam,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm nhiều,3
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm nhiều,5
+19,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Không quan tâm,2
+21,Nữ,Năm 4 trở lên,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,3
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,3
+23,Nữ,Năm 4,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,4
+20,Nam,Năm 2,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,5
+21,Nữ,Năm 4,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,4
+20,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm nhiều,5
+19,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+20,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,3
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,4
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+23,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+19,Khác,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Ít quan tâm,4
+21,Nam,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+17,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,5
+20,Nam,Năm 3,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Không quan tâm,0
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+21,Nữ,Năm 3,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Ít quan tâm,3
+21,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,7
+21,Nữ,Năm 4,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+21,Nữ,Năm 3,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm rất nhiều,4
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,4
+21,Nữ,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,5
+21,Nam,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,6
+20,Nam,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,4
+21,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,6
+20,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+18,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,6
+21,Nam,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,2
+20,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,4
+21,Nữ,Năm 4,Dưới 2 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,5
+21,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,3
+19,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm nhiều,7
+18,Nam,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+19,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+21,Nam,Năm 4,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,3
+21,Nữ,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,5
+20,Nam,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,3
+20,Nam,Năm 3,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm nhiều,4
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+17,Khác,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+19,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm  trung bình,1
+18,Nam,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+22,Nam,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Ít quan tâm,3
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,0
+21,Nữ,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,0
+22,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,1
+21,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,6
+19,Nữ,Năm 2,Dưới 2 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+18,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+18,Nữ,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm nhiều,5
+19,Nam,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+22,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,2
+22,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm rất nhiều,6
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng rất nhiều,Không hỗ trợ,Ít quan tâm,2
+19,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+19,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+20,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm nhiều,5
+20,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,6
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+21,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+22,Nam,Năm 4 trở lên,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+22,Khác,Năm 3,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+19,Khác,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,5
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+21,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+20,Nam,Năm 2,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,3
+20,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,6
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,0
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,4
+19,Nữ,Năm 1,Trên 6 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,2
+18,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+23,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Ít quan tâm,5
+19,Nữ,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,6
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,2
+23,Nữ,Năm 4 trở lên,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Ít hỗ trợ,Không quan tâm,2
+19,Nữ,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,2
+19,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Ít quan tâm,3
+22,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,3
+18,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,7
+21,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,2
+19,Nam,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,7
+19,Nữ,Năm 2,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,5
+20,Nữ,Năm 3,Dưới 2 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm rất nhiều,6
+22,Nam,Năm 4,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,3
+21,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,7
+18,Nữ,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm nhiều,8
+21,Nữ,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,1
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,2
+20,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,3
+19,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,5
+19,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,5
+23,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Không quan tâm,1
+19,Nam,Năm 1,Dưới 2 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+20,Khác,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+22,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+21,Nữ,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,4
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Ít quan tâm,3
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,4
+21,Nữ,Năm 4,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,7
+18,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,7
+21,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+21,Nữ,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,6
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,3
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,7
+19,Nam,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+21,Nữ,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,5
+23,Nam,Năm 4 trở lên,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Không quan tâm,1
+20,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,5
+19,Nữ,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm rất nhiều,5
+20,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,2
+18,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,4
+19,Nam,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+18,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,4
+19,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+19,Nam,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,5
+18,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,4
+21,Nam,Năm 3,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,7
+21,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,0
+20,Nữ,Năm 3,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Ít quan tâm,3
+17,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,3
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+20,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm  trung bình,4
+21,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,4
+20,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+23,Nam,Năm 3,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm nhiều,3
+21,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,6
+22,Nữ,Năm 4 trở lên,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+21,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+18,Nữ,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Ít quan tâm,2
+21,Nữ,Năm 4,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,4
+21,Nữ,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,4
+21,Nam,Năm 3,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Không ảnh hưởng,Ít hỗ trợ,Ít quan tâm,3
+19,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,4
+21,Nữ,Năm 4 trở lên,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,6
+18,Nam,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Ít quan tâm,3
+22,Nữ,Năm 4 trở lên,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,6
+19,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm nhiều,6
+18,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+19,Nam,Năm 1,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+21,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+23,Nam,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+18,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,3
+23,Nam,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,6
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,2
+22,Nữ,Năm 4 trở lên,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+21,Nữ,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,5
+20,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm rất nhiều,7
+21,Khác,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,4
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,1
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,3
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,5
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,1
+21,Nam,Năm 3,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Ít quan tâm,2
+22,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+25,Nam,Năm 4 trở lên,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,5
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm rất nhiều,4
+21,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm nhiều,6
+18,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,3
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,3
+18,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,4
+21,Nữ,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,4
+23,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,5
+23,Nữ,Năm 4 trở lên,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,7
+22,Nữ,Năm 4 trở lên,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,5
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,1
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,4
+21,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Không hỗ trợ,Quan tâm  trung bình,4
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,4
+19,Nam,Năm 2,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,4
+21,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,0
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,1
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,4
+22,Nam,Năm 4,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+22,Nữ,Năm 4,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,4
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+20,Nữ,Năm 3,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,4
+21,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+22,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Không hỗ trợ,Quan tâm nhiều,4
+18,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,5
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,4
+21,Nữ,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,7
+20,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,4
+20,Nữ,Năm 1,Dưới 2 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm nhiều,2
+20,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+21,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,5
+20,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,5
+22,Nữ,Năm 4 trở lên,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,7
+18,Nam,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,0
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,0
+19,Nam,Năm 3,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm nhiều,5
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Ít hỗ trợ,Ít quan tâm,1
+17,Nữ,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,5
+18,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,5
+18,Nam,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm  trung bình,4
+20,Nam,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+22,Nữ,Năm 4,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Không hỗ trợ,Ít quan tâm,2
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,3
+20,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Ít quan tâm,2
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Ít quan tâm,6
+18,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm nhiều,7
+19,Nam,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,5
+22,Nữ,Năm 4 trở lên,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+21,Nữ,Năm 4,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+21,Nam,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,6
+20,Nữ,Năm 3,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Không quan tâm,3
+20,Nam,Năm 2,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,5
+19,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng rất nhiều,Ít hỗ trợ,Ít quan tâm,1
+19,Nữ,Năm 3,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+21,Nữ,Năm 4,Trên 6 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,5
+20,Nam,Năm 3,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng rất nhiều,Ít hỗ trợ,Không quan tâm,0
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,3
+20,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,8
+20,Khác,Năm 3,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,5
+21,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm  trung bình,1
+19,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ rất nhiều,Không quan tâm,3
+22,Nữ,Năm 4,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Không quan tâm,3
+22,Nam,Năm 4,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Không quan tâm,1
+21,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm rất nhiều,6
+20,Nữ,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+20,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,2
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,6
+22,Nam,Năm 3,Dưới 2 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,4
+20,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+22,Nữ,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,2
+20,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+19,Nam,Năm 2,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+20,Nam,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,5
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,4
+19,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Không quan tâm,3
+19,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm rất nhiều,6
+21,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+20,Nam,Năm 3,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+22,Nữ,Năm 4,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,5
+20,Nữ,Năm 3,Dưới 2 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+19,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+20,Nam,Năm 2,Dưới 2 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+21,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Không hỗ trợ,Quan tâm nhiều,5
+20,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Ít quan tâm,2
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,3
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+22,Nữ,Năm 4,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm nhiều,4
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+19,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,4
+18,Nam,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,0
+24,Nữ,Năm 4 trở lên,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,3
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,4
+19,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm rất nhiều,8
+20,Nữ,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,5
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,4
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,3
+21,Nữ,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,6
+18,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,6
+20,Nữ,Năm 3,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm nhiều,6
+20,Khác,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+19,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,5
+22,Nam,Năm 4 trở lên,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,3
+22,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm rất nhiều,5
+18,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Ít quan tâm,3
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,2
+22,Nam,Năm 4 trở lên,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,0
+22,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Không hỗ trợ,Ít quan tâm,4
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,0
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,2
+20,Nam,Năm 3,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,4
+19,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+24,Nữ,Năm 4 trở lên,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm  trung bình,4
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,4
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,5
+21,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+21,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,7
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+18,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,3
+19,Khác,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,2
+22,Nam,Năm 4 trở lên,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,4
+19,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+19,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,3
+22,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,3
+24,Nữ,Năm 4 trở lên,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+20,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+19,Nam,Năm 1,Dưới 2 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+21,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,3
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm  trung bình,3
+19,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+20,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,4
+20,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,4
+19,Nữ,Năm 1,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,3
+22,Nam,Năm 4,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,1
+23,Nam,Năm 4,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Ít quan tâm,3
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+20,Nam,Năm 3,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,6
+18,Nữ,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,4
+20,Nữ,Năm 2,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,4
+23,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,5
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,4
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,0
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,6
+19,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,3
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,5
+20,Nữ,Năm 3,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+22,Nữ,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,8
+19,Nam,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,2
+20,Nam,Năm 3,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+19,Nữ,Năm 3,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,3
+19,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,5
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Không ảnh hưởng,Ít hỗ trợ,Ít quan tâm,4
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+20,Nam,Năm 3,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,4
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,6
+22,Nữ,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Ít quan tâm,3
+22,Khác,Năm 4 trở lên,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Không quan tâm,0
+20,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm  trung bình,5
+22,Nữ,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Không hỗ trợ,Quan tâm  trung bình,5
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,4
+18,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+19,Nữ,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+20,Nam,Năm 3,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm rất nhiều,5
+20,Nam,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,4
+20,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,1
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Không quan tâm,0
+20,Nam,Năm 2,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm  trung bình,4
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,1
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+18,Nữ,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+22,Nam,Năm 4 trở lên,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,3
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,2
+22,Nữ,Năm 4 trở lên,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,1
+23,Nữ,Năm 4,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+24,Nam,Năm 4 trở lên,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,4
+20,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,4
+21,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,8
+21,Nữ,Năm 4,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+18,Nữ,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,5
+21,Nam,Năm 3,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+20,Nam,Năm 3,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,7
+22,Nữ,Năm 4 trở lên,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,8
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,8
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+22,Nam,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,1
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,6
+19,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,7
+19,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,3
+18,Nam,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,0
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Ít quan tâm,3
+19,Nam,Năm 1,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,2
+18,Khác,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+22,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,4
+23,Nam,Năm 4,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+19,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,3
+20,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,8
+22,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,8
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Ít quan tâm,5
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+19,Nữ,Năm 2,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Ít quan tâm,3
+19,Khác,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,0
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm nhiều,4
+21,Nữ,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+19,Nữ,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,2
+19,Nam,Năm 2,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+20,Khác,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+19,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Không hỗ trợ,Quan tâm nhiều,2
+20,Nam,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,7
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,2
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,4
+21,Nữ,Năm 2,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,6
+19,Nữ,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,5
+21,Nam,Năm 4,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,0
+19,Nam,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,2
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,4
+18,Nữ,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,7
+22,Nữ,Năm 4 trở lên,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm nhiều,5
+22,Nữ,Năm 4 trở lên,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,3
+22,Khác,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,4
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,0
+19,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,5
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,2
+21,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Không hỗ trợ,Quan tâm rất nhiều,5
+20,Nam,Năm 3,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,6
+22,Nữ,Năm 4 trở lên,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,4
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm  trung bình,3
+22,Nữ,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Không quan tâm,1
+19,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm rất nhiều,5
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,6
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,0
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm nhiều,7
+19,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm rất nhiều,6
+20,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,8
+19,Nữ,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm  trung bình,4
+19,Nam,Năm 1,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,4
+20,Nam,Năm 3,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+19,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+18,Nữ,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Không hỗ trợ,Không quan tâm,2
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,1
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Ít quan tâm,3
+18,Nam,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,3
+20,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,3
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm nhiều,6
+20,Nữ,Năm 3,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,6
+20,Nam,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,6
+21,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,6
+22,Nữ,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,3
+19,Nữ,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,3
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm nhiều,4
+22,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,5
+20,Nữ,Năm 3,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,6
+18,Nữ,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+20,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+21,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm nhiều,4
+18,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,2
+19,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm  trung bình,1
+22,Nam,Năm 4,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,3
+18,Nữ,Năm 1,Dưới 2 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+19,Khác,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+22,Nam,Năm 3,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+22,Nam,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,4
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,6
+20,Nam,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,3
+20,Nam,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Ít quan tâm,2
+19,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,0
+18,Nữ,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+19,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,0
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+19,Nữ,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Không quan tâm,0
+20,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Ít quan tâm,1
+21,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Không hỗ trợ,Quan tâm  trung bình,3
+21,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,5
+21,Nữ,Năm 3,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+20,Nữ,Năm 3,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm rất nhiều,7
+19,Nam,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,4
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,5
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,4
+19,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,5
+18,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,5
+21,Nam,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm rất nhiều,3
+22,Nữ,Năm 4 trở lên,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+20,Nữ,Năm 3,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,4
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+17,Khác,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,2
+19,Khác,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm  trung bình,7
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Ít quan tâm,3
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ rất nhiều,Không quan tâm,4
+19,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+21,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,5
+21,Nữ,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Không ảnh hưởng,Ít hỗ trợ,Không quan tâm,0
+18,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+19,Nữ,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,0
+18,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,7
+22,Nữ,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,4
+22,Nam,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,4
+20,Nữ,Năm 3,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Không hỗ trợ,Quan tâm  trung bình,2
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,5
+22,Nam,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,3
+20,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm nhiều,3
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Ít quan tâm,3
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+19,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,8
+19,Nam,Năm 2,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,5
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Không quan tâm,1
+18,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,4
+18,Khác,Năm 1,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,1
+21,Nữ,Năm 4 trở lên,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+19,Khác,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,4
+20,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Ít quan tâm,1
+20,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,5
+21,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+20,Nữ,Năm 3,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Ít quan tâm,3
+19,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,3
+18,Nam,Năm 2,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+19,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Ít quan tâm,3
+18,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm nhiều,6
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+21,Nam,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm  trung bình,5
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm nhiều,5
+17,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+20,Khác,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm nhiều,6
+21,Nam,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,5
+18,Khác,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,5
+21,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+19,Nữ,Năm 1,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Không quan tâm,0
+19,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,7
+22,Nam,Năm 4 trở lên,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Quan tâm rất nhiều,2
+20,Nam,Năm 3,Dưới 2 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+23,Nữ,Năm 4 trở lên,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+20,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,6
+18,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,0
+19,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,3
+21,Nữ,Năm 4 trở lên,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,7
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ rất nhiều,Ít quan tâm,3
+21,Nữ,Năm 4,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm rất nhiều,3
+19,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,1
+22,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,4
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm nhiều,5
+23,Nữ,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,6
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Không ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,3
+19,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+21,Nữ,Năm 4,Dưới 2 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,3
+21,Nữ,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,3
+21,Nam,Năm 4,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,3
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,4
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+19,Khác,Năm 3,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Ít quan tâm,4
+20,Khác,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,6
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,2
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,4
+20,Nam,Năm 3,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,5
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm rất nhiều,5
+21,Nam,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm rất nhiều,5
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+23,Nữ,Năm 4 trở lên,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+19,Nữ,Năm 2,Trên 6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,3
+20,Nữ,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,5
+24,Nữ,Năm 4 trở lên,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,1
+20,Nữ,Năm 4,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ rất nhiều,Ít quan tâm,2
+22,Nam,Năm 4 trở lên,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm rất nhiều,6
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+22,Nữ,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+22,Nữ,Năm 4 trở lên,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+19,Nữ,Năm 2,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,6
+22,Nam,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Không quan tâm,2
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,4
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,3
+22,Nam,Năm 4 trở lên,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,3
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Quan tâm rất nhiều,3
+19,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Ít quan tâm,2
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm nhiều,3
+18,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm  trung bình,5
+23,Nam,Năm 4 trở lên,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Không quan tâm,1
+21,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,3
+19,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Ít quan tâm,1
+22,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,5
+20,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng rất nhiều,Không hỗ trợ,Quan tâm nhiều,4
+21,Nữ,Năm 2,Dưới 2 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,3
+19,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+17,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,2
+20,Nam,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Không quan tâm,1
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,2
+19,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,5
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Không ảnh hưởng,Ít hỗ trợ,Không quan tâm,1
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,3
+22,Nữ,Năm 4 trở lên,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+21,Nam,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,5
+20,Nam,Năm 1,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+21,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,0
+25,Nam,Năm 4 trở lên,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,2
+18,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Không ảnh hưởng,Ít hỗ trợ,Không quan tâm,0
+22,Nam,Năm 3,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,7
+19,Nữ,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,2
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm  trung bình,2
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Ít hỗ trợ,Ít quan tâm,5
+21,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,1
+21,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Ít quan tâm,0
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,7
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,5
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,6
+18,Nữ,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Không hỗ trợ,Quan tâm  trung bình,2
+20,Nữ,Năm 3,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Ít quan tâm,3
+21,Nam,Năm 3,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Ít hỗ trợ,Ít quan tâm,1
+22,Nam,Năm 3,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,6
+20,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,5
+21,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,5
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,5
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+21,Nữ,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,4
+21,Nữ,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,2
+21,Nam,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+22,Nữ,Năm 4 trở lên,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,5
+24,Nữ,Năm 4 trở lên,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,7
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,2
+20,Nữ,Năm 3,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm nhiều,4
+22,Nam,Năm 4 trở lên,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm nhiều,8
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,2
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Ít quan tâm,5
+19,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,4
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm  trung bình,5
+20,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,2
+19,Khác,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,1
+19,Nữ,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,1
+19,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm  trung bình,5
+23,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,2
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,4
+19,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,5
+21,Nữ,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,4
+20,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,5
+21,Nữ,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm rất nhiều,9
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Không hỗ trợ,Quan tâm nhiều,7
+20,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,3
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,2
+20,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Không hỗ trợ,Quan tâm rất nhiều,7
+22,Nam,Năm 4 trở lên,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+24,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+21,Nữ,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+22,Nam,Năm 3,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,5
+19,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,2
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,6
+22,Nữ,Năm 4,Dưới 2 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,2
+19,Nam,Năm 1,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,1
+18,Nữ,Năm 1,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+19,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm rất nhiều,5
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,1
+20,Nam,Năm 3,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,4
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,4
+19,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,7
+21,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,2
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,6
+20,Nam,Năm 3,Dưới 2 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm nhiều,2
+19,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm rất nhiều,7
+18,Nam,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,5
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+21,Nữ,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Không quan tâm,0
+17,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm  trung bình,3
+23,Nam,Năm 4 trở lên,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,4
+20,Nam,Năm 2,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm  trung bình,1
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm nhiều,7
+20,Nữ,Năm 3,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,5
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,4
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,2
+22,Nữ,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm nhiều,6
+17,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,1
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm nhiều,4
+20,Nữ,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+20,Nam,Năm 3,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,1
+23,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm nhiều,7
+23,Nữ,Năm 4 trở lên,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,3
+21,Nam,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,6
+21,Nam,Năm 4,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,5
+19,Nữ,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+18,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,2
+22,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Không hỗ trợ,Ít quan tâm,1
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,2
+21,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+17,Nữ,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Không ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,4
+22,Nữ,Năm 4,Dưới 2 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm  trung bình,4
+20,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,5
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm rất nhiều,2
+22,Nam,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm  trung bình,3
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,6
+22,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm nhiều,4
+20,Khác,Năm 3,Dưới 2 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+20,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,7
+18,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Ít quan tâm,3
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Không ảnh hưởng,Không hỗ trợ,Không quan tâm,0
+18,Nữ,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm  trung bình,4
+21,Nam,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Không hỗ trợ,Quan tâm nhiều,6
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,5
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,0
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,5
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,6
+20,Nam,Năm 3,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,3
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,5
+19,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,6
+20,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,7
+20,Khác,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,2
+19,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,6
+21,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+21,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+21,Nam,Năm 3,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,5
+20,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Không quan tâm,1
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,1
+18,Nam,Năm 1,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+23,Nữ,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Ít quan tâm,3
+22,Nam,Năm 4 trở lên,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm nhiều,3
+21,Nữ,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Ít quan tâm,2
+18,Nữ,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,4
+19,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ rất nhiều,Không quan tâm,2
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,6
+20,Nam,Năm 2,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,5
+22,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Không hỗ trợ,Quan tâm  trung bình,0
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm nhiều,6
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+20,Nam,Năm 4,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm nhiều,3
+23,Nữ,Năm 4 trở lên,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,4
+21,Nữ,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+19,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm nhiều,5
+21,Nam,Năm 3,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,3
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm rất nhiều,7
+21,Khác,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,7
+20,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm  trung bình,7
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,4
+20,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,3
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm  trung bình,4
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+22,Nữ,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,3
+22,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Không hỗ trợ,Quan tâm nhiều,4
+18,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,3
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm  trung bình,5
+22,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Không ảnh hưởng,Không hỗ trợ,Ít quan tâm,2
+18,Nữ,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,5
+22,Nữ,Năm 4 trở lên,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,6
+21,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Ít quan tâm,3
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm rất nhiều,5
+22,Nữ,Năm 4,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Không quan tâm,0
+18,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,5
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,5
+22,Nam,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,3
+20,Nam,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,4
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+21,Nữ,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,5
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm nhiều,7
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+18,Nam,Năm 1,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm rất nhiều,7
+21,Nữ,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  nhiều,Ít quan tâm,3
+19,Nam,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+19,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+22,Nam,Năm 4,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,1
+21,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,4
+21,Nam,Năm 4,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,4
+21,Nam,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,7
+19,Nam,Năm 2,Dưới 2 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+20,Nữ,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,1
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,9
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+21,Nam,Năm 3,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm rất nhiều,5
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,1
+19,Nữ,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Ít quan tâm,5
+22,Nam,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Không quan tâm,0
+19,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm  trung bình,1
+20,Nam,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,5
+21,Nữ,Năm 4,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,6
+19,Nữ,Năm 2,Trên 6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ rất nhiều,Quan tâm rất nhiều,8
+19,Nữ,Năm 2,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Ít quan tâm,2
+19,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,7
+18,Nam,Năm 1,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,4
+20,Nam,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,4
+17,Nữ,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Không hỗ trợ,Quan tâm  trung bình,4
+18,Nữ,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Không quan tâm,1
+20,Nữ,Năm 3,2–4 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+20,Nữ,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm nhiều,4
+19,Nữ,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,1
+18,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,5
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,4
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng trung bình,Không hỗ trợ,Ít quan tâm,3
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm  trung bình,5
+21,Nữ,Năm 3,Dưới 2 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm  trung bình,2
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Không quan tâm,0
+20,Nữ,Năm 3,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,2
+22,Nữ,Năm 4 trở lên,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Không ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,4
+22,Nữ,Năm 4 trở lên,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+18,Nữ,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,6
+21,Nữ,Năm 4,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Không hỗ trợ,Quan tâm nhiều,2
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,6
+22,Nữ,Năm 2,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Không quan tâm,0
+20,Nam,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Không,Không ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,2
+19,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,5
+19,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+20,Nam,Năm 1,2–4 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng rất nhiều,Ít hỗ trợ,Quan tâm rất nhiều,5
+22,Nữ,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Quan tâm  trung bình,4
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm nhiều,6
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Không,Ảnh hưởng nhiều,Ít hỗ trợ,Quan tâm nhiều,3
+21,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Không hỗ trợ,Quan tâm nhiều,3
+21,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Ít quan tâm,4
+22,Nam,Năm 4 trở lên,Trên 6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,8
+21,Nam,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,5
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Không quan tâm,2
+20,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ít ảnh hưởng,Ít hỗ trợ,Không quan tâm,3
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Không hỗ trợ,Quan tâm  trung bình,3
+19,Nữ,Năm 2,Trên 6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+20,Nữ,Năm 3,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+19,Nữ,Năm 2,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ rất nhiều,Quan tâm nhiều,6
+18,Nam,Năm 1,Trên 6 giờ/ngày,Trên 15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,4
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Không ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm nhiều,4
+21,Nữ,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,6
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm rất nhiều,3
+18,Nữ,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+22,Nữ,Năm 3,Trên 6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,3
+19,Khác,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,1
+19,Nam,Năm 2,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ rất nhiều,Quan tâm  trung bình,2
+21,Nam,Năm 2,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,2
+19,Nam,Năm 2,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  nhiều,Quan tâm  trung bình,2
+20,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,5
+21,Nữ,Năm 3,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm  trung bình,4
+21,Nữ,Năm 3,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,5
+19,Nữ,Năm 2,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Ít quan tâm,6
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,4
+23,Nữ,Năm 4 trở lên,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+21,Nam,Năm 3,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ rất nhiều,Quan tâm nhiều,5
+17,Nam,Năm 1,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm rất nhiều,8
+19,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,4
+22,Nam,Năm 4 trở lên,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Không quan tâm,1
+19,Nữ,Năm 1,Dưới 2 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm rất nhiều,7
+20,Nữ,Năm 3,Trên 4–6 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Ít quan tâm,5
+19,Nữ,Năm 2,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,6
+20,Nam,Năm 2,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+18,Nam,Năm 1,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,6
+19,Nam,Năm 2,2–4 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+23,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Không,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,4
+20,Nam,Năm 3,Trên 4–6 giờ/ngày,Dưới 5 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm nhiều,3
+18,Nam,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,2
+22,Nam,Năm 4,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Không hỗ trợ,Quan tâm  trung bình,3
+18,Nam,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
+20,Nam,Năm 3,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,7
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+20,Nữ,Năm 3,2–4 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Hỗ trợ  nhiều,Quan tâm rất nhiều,9
+21,Nữ,Năm 4,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  nhiều,Quan tâm nhiều,5
+19,Nam,Năm 2,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng rất nhiều,Không hỗ trợ,Quan tâm  trung bình,5
+20,Nam,Năm 4,Dưới 2 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,2
+22,Nữ,Năm 3,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,5
+19,Nam,Năm 1,Trên 6 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  nhiều,Quan tâm  trung bình,3
+17,Nữ,Năm 1,2–4 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Ít quan tâm,3
+20,Nam,Năm 2,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Ít quan tâm,3
+18,Nam,Năm 1,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ít ảnh hưởng,Ít hỗ trợ,Ít quan tâm,0
+19,Nữ,Năm 2,Trên 6 giờ/ngày,Trên 15 giờ/tuần,Có,Ít ảnh hưởng,Hỗ trợ  trung bình,Ít quan tâm,3
+20,Nữ,Năm 2,Dưới 2 giờ/ngày,Trên 15 giờ/tuần,Có,Ảnh hưởng trung bình,Ít hỗ trợ,Quan tâm  trung bình,6
+19,Nam,Năm 3,Trên 6 giờ/ngày,Trên 10–15 giờ/tuần,Có,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm nhiều,5
+21,Nam,Năm 4,Trên 4–6 giờ/ngày,5–10 giờ/tuần,Có,Ảnh hưởng nhiều,Hỗ trợ  trung bình,Ít quan tâm,2
+22,Nam,Năm 4 trở lên,Trên 4–6 giờ/ngày,Trên 10–15 giờ/tuần,Không,Ảnh hưởng rất nhiều,Hỗ trợ  trung bình,Quan tâm nhiều,3
+21,Nữ,Năm 4,2–4 giờ/ngày,5–10 giờ/tuần,Không,Ảnh hưởng trung bình,Hỗ trợ  trung bình,Quan tâm  trung bình,4
